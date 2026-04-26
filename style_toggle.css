@@ -1,0 +1,45 @@
+.style-toggle-checkbox {
+  width: 14px;
+  height: 14px;
+  cursor: pointer;
+}
+
+/* Bulk toggle button (enable/disable all selected styles)
+   Inserted right before Forge's built-in clear (X) control inside Styles multiselect */
+.style-toggle-bulk-btn {
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 6px;
+
+  position: relative;
+  user-select: none;
+  cursor: pointer;
+
+  font-size: 18px;
+  line-height: 1;
+  font-weight: 500;
+
+  border-radius: 6px;
+  color: rgba(255, 255, 255, 0.85);
+  background: transparent;
+}
+
+.style-toggle-bulk-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 1);
+}
+
+/* Slash overlay when NOT all styles are enabled (i.e. some/all disabled) */
+.style-toggle-bulk-btn.style-toggle-bulk-all-off::after {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 2px;
+  background: currentColor;
+  transform: rotate(-45deg);
+  opacity: 0.9;
+  pointer-events: none;
+}
