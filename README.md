@@ -52,6 +52,10 @@ The extension adds a **Style Toggle** section in WebUI settings:
 - Enable checkboxes for selected Styles
 - Remember disabled styles in browser
 
+## License
+
+See [LICENSE.md](LICENSE.md).
+
 ## Notes
 
 This extension is designed for Forge / A1111-style WebUI interfaces. It modifies the browser UI and generation payloads defensively, so if the expected Styles component is not found, it should fail without breaking generation.
